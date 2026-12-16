@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - Online Food Ordering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">🍔 Foodie</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="cart-btn" onclick="scrollToCart()">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Delicious Food Delivered To Your Door</h1>
+            <p>Enjoy your favourite meals with Foodie.</p>
+            <a href="#menu" class="hero-btn">Order Now</a>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="categories">
+        <h2>Food Categories</h2>
+
+        
+          
+<div class="category-list">
+    <div class="category" onclick="filterCategory('All')">🍽️ All</div>
+    <div class="category" onclick="filterCategory('Pizza')">🍕 Pizza</div>
+    <div class="category" onclick="filterCategory('Burgers')">🍔 Burgers</div>
+    <div class="category" onclick="filterCategory('Pasta')">🍝 Pasta</div>
+    <div class="category" onclick="filterCategory('Snacks')">🍟 Snacks</div>
+    <div class="category" onclick="filterCategory('Desserts')">🍰 Desserts</div>
+    <div class="category" onclick="filterCategory('Drinks')">🥤 Drinks</div>
+
+
+        </div>
+    </section>
+
+    <!-- Food Menu -->
+    <section class="menu" id="menu">
+        <h2>Our Popular Foods</h2>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search your favourite food..."
+        >
+
+        <div class="food-container" id="food-container">
+            <!-- Food items added through JavaScript -->
+        </div>
+    </section>
+
+    <!-- Shopping Cart -->
+    <section class="cart-section" id="cart">
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cart-items">
+            <p class="empty-cart">Your cart is empty.</p>
+        </div>
+
+        <h3>Total: ₹<span id="total">0</span></h3>
+
+        <button class="order-btn" onclick="placeOrder()">
+            Place Order
+        </button>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h2>🍔 Foodie</h2>
+        <p>Fresh Food | Fast Delivery | Happy Customers</p>
+        <p>© 2026 Foodie. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
